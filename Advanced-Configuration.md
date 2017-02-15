@@ -1,5 +1,3 @@
-# Advanced Configuration
-
 Additional configuration options are available for Judge. They are found in the `config.py` file:
 ```
 DEBUG = False
