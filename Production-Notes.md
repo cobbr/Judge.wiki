@@ -1,5 +1,3 @@
-# Production Notes
-
 For a production deployment of Judge, a few extra configurations are necessary.
 
 ## Configuration Files
